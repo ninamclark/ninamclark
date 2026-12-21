@@ -61,7 +61,8 @@ I've always loved making things, so there's usually something in progress on my 
 ---
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ninamclark&show_icons=true&hide_border=true&theme=transparent&title_color=FFCB05&icon_color=00274C" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ninamclark&show_icons=true&hide_rank=true&include_all_commits=true&hide_border=true&theme=transparent&title_color=FFCB05&icon_color=00274C" alt="GitHub stats"/>
+  <img height="165" src="https://streak-stats.demolab.com?user=ninamclark&hide_border=true&background=00000000&ring=FFCB05&fire=FFCB05&currStreakLabel=FFCB05" alt="Contribution streak"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ninamclark&layout=compact&hide_border=true&theme=transparent&title_color=FFCB05" alt="Top languages"/>
 </p>
 
