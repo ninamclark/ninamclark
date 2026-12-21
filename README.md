@@ -1,5 +1,3 @@
-README
- · MD
 <h1 align="center">hi, i'm nina!</h1>
  
 <p align="center">
@@ -35,15 +33,19 @@ I'm drawn to problems that involve both **building something** and **figuring ou
 
 ---
 
-### 📚 Coursework
+<details>
+<summary><b>📚 Coursework</b></summary>
+<br/>
 
 **Completed:** EECS 203 (Discrete Math) · EECS 280 (Programming & Data Structures) · EECS 281 (Data Structures & Algorithms) · EECS 370 (Computer Organization) · EECS 376 (Foundations of Computer Science) · EECS 481 (Software Engineering) · EECS 485 (Web Systems) · EECS 497 (Human-Centered Software Design & Development)
 
 **Winter 2027:** EECS 493 (User Interface Development) · EECS 498 (Advanced Principles of Software Design)
 
----
+</details>
 
-### 🧰 Toolbox
+<details>
+<summary><b>🧰 Toolbox</b></summary>
+<br/>
 
 **Languages:** C++ · Python · TypeScript · JavaScript · HTML/CSS · SQL
 **Frontend:** React · Vite · Tailwind · Recharts · Plotly.js
@@ -55,9 +57,11 @@ I'm drawn to problems that involve both **building something** and **figuring ou
   <img src="https://skillicons.dev/icons?i=cpp,py,ts,js,html,css,react,vite,tailwind,nodejs,sqlite,aws,cloudflare,figma,git" alt="tech stack"/>
 </p>
 
----
+</details>
 
-### 🍞 Off the keyboard
+<details>
+<summary><b>🍞 Off the keyboard</b></summary>
+<br/>
 
 I've always loved making things, so there's usually something in progress on my laptop, my easel, or my kitchen counter.
 
@@ -66,12 +70,20 @@ I've always loved making things, so there's usually something in progress on my 
 - 📖 Reading, and working my way through every café in Ann Arbor
 - 🎧 On repeat: Gracie Abrams, Lizzy McAlpine, The Beatles
 
----
+</details>
+
+<details>
+<summary><b>📊 GitHub stats</b></summary>
+<br/>
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ninamclark&show_icons=true&hide_rank=true&include_all_commits=true&hide_border=true&theme=transparent&title_color=FFCB05&icon_color=00274C" alt="GitHub stats"/>
   <img height="165" src="https://streak-stats.demolab.com?user=ninamclark&hide_border=true&background=00000000&ring=FFCB05&fire=FFCB05&currStreakLabel=FFCB05" alt="Contribution streak"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ninamclark&layout=compact&hide_border=true&theme=transparent&title_color=FFCB05" alt="Top languages"/>
 </p>
+
+</details>
+
+---
 
 <p align="center"><i>Open to new grad SWE, APM, and data roles. See more at <a href="https://ninaclark.dev">ninaclark.dev</a>.</i></p>
