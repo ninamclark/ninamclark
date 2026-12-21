@@ -1,4 +1,12 @@
-<h1 align="center">Hi, I'm Nina 👋</h1>
+README
+ · MD
+<h1 align="center">hi, i'm nina!</h1>
+ 
+<p align="center">
+  <a href="https://ninaclark.dev">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=800&color=FFCB05&center=true&vCenter=true&width=480&lines=cs+%2B+math+%40+umich+%E3%80%B0;writing+code+%26+baking+sourdough;turning+ideas+into+things+people+use;always+one+more+tab+open" alt="typing intro"/>
+  </a>
+</p>
 
 <p align="center">
   <b>Senior @ University of Michigan</b> · Computer Science & Engineering, Math minor<br/>
