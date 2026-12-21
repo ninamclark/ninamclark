@@ -27,12 +27,6 @@ I'm drawn to problems that involve both **building something** and **figuring ou
 
 ---
 
-### 🏛️ Right now
-
-**President, Engineering Student Government.** I lead the executive board and senate representing **10,000+ engineering students**. This year that means rewriting our constitution and bylaws, launching a resource lending program, and organizing **Michigan's first women+ hackathon** for early 2027.
-
----
-
 <details>
 <summary><b>📚 Coursework</b></summary>
 <br/>
