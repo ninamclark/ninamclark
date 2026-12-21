@@ -2,7 +2,7 @@
  
 <p align="center">
   <a href="https://ninaclark.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=800&color=FFCB05&center=true&vCenter=true&width=480&lines=cs+%2B+math+%40+umich+%E3%80%B0;writing+code+%26+baking+sourdough;turning+ideas+into+things+people+use;always+one+more+tab+open" alt="typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=800&color=FFCB05&center=true&vCenter=true&width=480&lines=cs+%2B+math+%40+umich+%E3%80%B0;engineer+%2B+designer+%2B+data+nerd;git+commit+-m+%22just+one+more+feature%22;currently%3A+squashing+bugs+%F0%9F%90%9B;localhost%3A3000+enthusiast" alt="typing intro"/>
   </a>
 </p>
 
