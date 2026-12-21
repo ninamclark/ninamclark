@@ -1,16 +1,72 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Nina 👋</h1>
 
-<!--
-**ninamclark/ninamclark** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>Senior @ University of Michigan</b> · Computer Science & Engineering, Math minor<br/>
+  Interested in where technology, data, and business meet, and how an idea becomes something people actually use
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://ninaclark.dev"><img src="https://img.shields.io/badge/ninaclark.dev-FFCB05?style=for-the-badge&logo=googlechrome&logoColor=00274C" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/ninamclark/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:ninclark@umich.edu"><img src="https://img.shields.io/badge/Email-00274C?style=for-the-badge&logo=gmail&logoColor=FFCB05" alt="Email"/></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### ⚡ About me
+
+I'm drawn to problems that involve both **building something** and **figuring out how it should work for people**. My work spans design, development, and the teams that bring them together.
+
+- 🎯 Looking for **new grad roles** in software engineering, product, and data
+- 💻 Most at home in **C++** and **TypeScript**, and I really enjoy the algorithm-heavy style of EECS 281
+- 🧩 Two NeetCode problems a day, every day
+
+---
+
+### 🏛️ Right now
+
+**President, Engineering Student Government.** I lead the executive board and senate representing **10,000+ engineering students**. This year that means rewriting our constitution and bylaws, launching a resource lending program, and organizing **Michigan's first women+ hackathon** for early 2027.
+
+**VP of Development, VOID Tech.** I oversee the club's development projects from design through delivery.
+
+---
+
+### 📚 Coursework
+
+**Completed:** EECS 203 (Discrete Math) · EECS 280 (Programming & Data Structures) · EECS 281 (Data Structures & Algorithms) · EECS 370 (Computer Organization) · EECS 376 (Foundations of Computer Science) · EECS 481 (Software Engineering) · EECS 485 (Web Systems) · EECS 497 (Human-Centered Software Design & Development)
+
+**Winter 2027:** EECS 493 (User Interface Development) · EECS 498 (Advanced Principles of Software Design) · MATH 310 · TCHNCLCM 497 · ARTDES 172 · ENGR 499
+
+---
+
+### 🧰 Toolbox
+
+**Languages:** C++ · Python · TypeScript · JavaScript · HTML/CSS · SQL
+**Frontend:** React · Vite · Tailwind · Recharts · Plotly.js
+**Backend & infra:** Node · SQLite · AWS EC2 · Caddy · Cloudflare
+**ML & data:** CNNs · transfer learning · Grad-CAM · Excel
+**Design:** Figma · brand systems · UX flows · illustration
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,py,ts,js,html,css,react,vite,tailwind,nodejs,sqlite,aws,cloudflare,figma,git" alt="tech stack"/>
+</p>
+
+---
+
+### 🍞 Off the keyboard
+
+I've always loved making things, so there's usually something in progress on my laptop, my easel, or my kitchen counter.
+
+- 🍞 Baking a weekly batch of sourdough (still debugging the occasional loaf)
+- 🎨 Oil painting and pottery
+- 📖 Reading, and working my way through every café in Ann Arbor
+- 🎧 On repeat: Gracie Abrams, Lizzy McAlpine, The Beatles
+
+---
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ninamclark&show_icons=true&hide_border=true&theme=transparent&title_color=FFCB05&icon_color=00274C" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ninamclark&layout=compact&hide_border=true&theme=transparent&title_color=FFCB05" alt="Top languages"/>
+</p>
+
+<p align="center"><i>Open to new grad SWE, APM, and data roles. See more at <a href="https://ninaclark.dev">ninaclark.dev</a>.</i></p>
