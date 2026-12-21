@@ -19,11 +19,7 @@
 
 ---
 
-### ⚡ About me
-
-I'm drawn to problems that involve both **building something** and **figuring out how it should work for people**. My work spans design, development, and the teams that bring them together.
-
-- 🎯 Looking for **new grad roles** in software engineering, product, and data
+Looking for **new grad roles** in software engineering, product, and data
 
 ---
 
