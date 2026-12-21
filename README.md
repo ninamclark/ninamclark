@@ -18,8 +18,6 @@
 I'm drawn to problems that involve both **building something** and **figuring out how it should work for people**. My work spans design, development, and the teams that bring them together.
 
 - 🎯 Looking for **new grad roles** in software engineering, product, and data
-- 💻 Most at home in **C++** and **TypeScript**, and I really enjoy the algorithm-heavy style of EECS 281
-- 🧩 Two NeetCode problems a day, every day
 
 ---
 
@@ -27,15 +25,13 @@ I'm drawn to problems that involve both **building something** and **figuring ou
 
 **President, Engineering Student Government.** I lead the executive board and senate representing **10,000+ engineering students**. This year that means rewriting our constitution and bylaws, launching a resource lending program, and organizing **Michigan's first women+ hackathon** for early 2027.
 
-**VP of Development, VOID Tech.** I oversee the club's development projects from design through delivery.
-
 ---
 
 ### 📚 Coursework
 
 **Completed:** EECS 203 (Discrete Math) · EECS 280 (Programming & Data Structures) · EECS 281 (Data Structures & Algorithms) · EECS 370 (Computer Organization) · EECS 376 (Foundations of Computer Science) · EECS 481 (Software Engineering) · EECS 485 (Web Systems) · EECS 497 (Human-Centered Software Design & Development)
 
-**Winter 2027:** EECS 493 (User Interface Development) · EECS 498 (Advanced Principles of Software Design) · MATH 310 · TCHNCLCM 497 · ARTDES 172 · ENGR 499
+**Winter 2027:** EECS 493 (User Interface Development) · EECS 498 (Advanced Principles of Software Design)
 
 ---
 
@@ -44,7 +40,7 @@ I'm drawn to problems that involve both **building something** and **figuring ou
 **Languages:** C++ · Python · TypeScript · JavaScript · HTML/CSS · SQL
 **Frontend:** React · Vite · Tailwind · Recharts · Plotly.js
 **Backend & infra:** Node · SQLite · AWS EC2 · Caddy · Cloudflare
-**ML & data:** CNNs · transfer learning · Grad-CAM · Excel
+**ML & data:** CNNs · Excel
 **Design:** Figma · brand systems · UX flows · illustration
 
 <p>
